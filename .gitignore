@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+out/
+.cwa-uploads/
+__pycache__/
+.venv/
+*.log
